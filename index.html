@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ignited | Water Login & Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+    <div class="water-background">
+        <div class="bubble bubble-1"></div>
+        <div class="bubble bubble-2"></div>
+        <div class="bubble bubble-3"></div>
+        <div class="bubble bubble-4"></div>
+        <div class="bubble bubble-5"></div>
+    </div>
+
+    <div class="auth-wrapper">
+        <div class="auth-brand">
+            <img src="logos/Logo 1.svg" alt="Ignited logo" class="brand-logo">
+            <div class="brand-text">
+                <h1>Ignited</h1>
+                <p>Flow into your account like water.</p>
+            </div>
+        </div>
+
+        <div class="auth-card">
+            <div class="auth-tabs">
+                <button class="tab-button active" data-target="#login-panel">Login</button>
+                <button class="tab-button" data-target="#signup-panel">Sign Up</button>
+            </div>
+
+            <form id="login-panel" class="auth-panel active">
+                <div class="input-group">
+                    <label for="login-email">Email</label>
+                    <div class="input-box">
+                        <input id="login-email" type="email" placeholder="you@example.com" required>
+                        <i class='bx bxs-envelope'></i>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="login-password">Password</label>
+                    <div class="input-box">
+                        <input id="login-password" type="password" placeholder="••••••••" required>
+                        <i class='bx bxs-lock-alt'></i>
+                    </div>
+                </div>
+
+                <div class="row-between remember-forget">
+                    <label class="checkbox">
+                        <input type="checkbox">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="link subtle-link">Forgot password?</a>
+                </div>
+
+                <button type="submit" class="btn primary-btn">Login</button>
+
+                <p class="switch-text">
+                    Don’t have an account?
+                    <button type="button" class="inline-switch" data-target="#signup-panel">
+                        Sign up
+                    </button>
+                </p>
+            </form>
+
+            <!-- Sign Up -->
+            <form id="signup-panel" class="auth-panel">
+                <div class="input-group">
+                    <label for="signup-name">Full name</label>
+                    <div class="input-box">
+                        <input id="signup-name" type="text" placeholder="Your name" required>
+                        <i class='bx bxs-user'></i>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="signup-email">Email</label>
+                    <div class="input-box">
+                        <input id="signup-email" type="email" placeholder="you@example.com" required>
+                        <i class='bx bxs-envelope'></i>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="signup-password">Password</label>
+                    <div class="input-box">
+                        <input id="signup-password" type="password" placeholder="Create a password" required>
+                        <i class='bx bxs-lock-alt'></i>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="signup-confirm">Confirm password</label>
+                    <div class="input-box">
+                        <input id="signup-confirm" type="password" placeholder="Repeat your password" required>
+                        <i class='bx bxs-check-circle'></i>
+                    </div>
+                </div>
+
+                <label class="checkbox terms">
+                    <input type="checkbox" required>
+                    <span>I agree to the terms and privacy policy.</span>
+                </label>
+
+                <button type="submit" class="btn primary-btn">Create account</button>
+
+                <p class="switch-text">
+                    Already have an account?
+                    <button type="button" class="inline-switch" data-target="#login-panel">
+                        Log in
+                    </button>
+                </p>
+            </form>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+    <script type="module" src="firebaseauth.js"></script>
+</body>
+
+</html>
